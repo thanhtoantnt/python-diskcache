@@ -1,5 +1,6 @@
 -e .
 blue
+hypothesis
 coverage
 django==4.2.*
 django_redis
